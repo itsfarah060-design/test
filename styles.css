@@ -1,0 +1,68 @@
+body {
+    background-color:black;
+    
+}
+.center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;
+}
+.loading{
+    width: 300px;
+    height: 20px;
+    border: 2px solid black;
+    border-radius: 20px;
+    margin: 20px auto;
+    overflow: hidden;
+}
+
+.progress{
+    width: 0;
+    height: 100%;
+    background: #4CAF50;
+    animation: load 30s forwards;
+}
+
+@keyframes load{
+    from{
+        width: 0;
+    }
+    to{
+        width: 100%;
+    }
+}
+
+h3{
+    text-align: center;
+    color:white;
+}
+
+h4{
+    text-align: center;
+    color:white;   
+}
+
+.line {
+    opacity: 0;
+    animation: show 1s forwards;
+    text-align: center;
+    color:white;  
+}
+
+.line1 { animation-delay: 3s; }
+.line2 { animation-delay: 6s; }
+.line3 { animation-delay: 9s; }
+.line4 { animation-delay: 15s; }
+.line5 { animation-delay: 20s; }
+.line6 { animation-delay: 30s; }
+
+@keyframes show {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
